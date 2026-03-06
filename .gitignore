@@ -127,3 +127,9 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+# Proyecto Neumonia - Archivos pesados y dataset
+*.pdf
+*.zip
+DICOM/
+JPG/
+conv_MLP_84.h5
